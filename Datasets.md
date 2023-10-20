@@ -1,0 +1,2 @@
+- [Country211](https://github.com/openai/CLIP/blob/main/data/country211.md) (OpenAI); also available in torchvision
+- 
